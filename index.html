@@ -1105,6 +1105,11 @@
   .kit-fig img{display:block;width:100%;height:auto}
   .kit-fig-cap{display:block;font-size:12px;font-weight:700;color:var(--ink-faint);
     padding:9px 13px;border-top:1px solid var(--line);background:var(--surface)}
+  .kit-video-wrap{margin-bottom:8px}
+  .kit-video{position:relative;width:100%;aspect-ratio:16/9;border-radius:var(--r-md);overflow:hidden;
+    border:1px solid var(--line);background:#000;
+    box-shadow:0 24px 54px -38px color-mix(in srgb,var(--navy) 90%,transparent)}
+  .kit-video iframe{position:absolute;inset:0;width:100%;height:100%;border:0;display:block}
   @media (max-width:980px){
     .kit-tpl-box,.kit-auth-step{grid-template-columns:1fr;gap:18px}
   }
@@ -1950,6 +1955,17 @@
 
   <section class="sec">
     <div class="wrap">
+
+      <div class="kit-video-wrap reveal">
+        <header class="sec-head" style="margin:0 auto 28px">
+          <span class="eyebrow"><span class="dot"></span>影片教學</span>
+          <h2>先看影片，再跟著裝</h2>
+          <p>下載、解壓、拖進 Chrome、啟用授權，一次看完。影片可直接在這裡播放。</p>
+        </header>
+        <div class="kit-video">
+          <iframe src="https://www.youtube.com/embed/72Ben3QPwIY" title="批量發品工具安裝教學" loading="lazy" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+        </div>
+      </div>
 
       <div class="kit-dl reveal">
         <div class="kit-dl-main">
