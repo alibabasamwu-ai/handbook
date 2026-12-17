@@ -1045,7 +1045,75 @@
     .nav-links a{font-size:12.5px;padding:9px 6px}
     .nav-ext{margin-left:2px}
     .brand{font-size:16px;gap:9px}
-  }</style>
+  }
+  /* ---------- 批量發品工具：安裝教學頁 ---------- */
+  #page-ext-install code{font-family:ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;
+    font-size:.88em;background:var(--surface-2);border:1px solid var(--line);
+    border-radius:7px;padding:2px 7px;color:var(--navy);white-space:nowrap}
+  .kit-dl{display:flex;gap:30px;align-items:center;justify-content:space-between;flex-wrap:wrap;
+    padding:30px 34px;border:1px solid var(--line);border-radius:var(--r-md);
+    background:linear-gradient(135deg,var(--brand-tint) 0%,var(--surface) 58%);
+    box-shadow:0 22px 48px -34px color-mix(in srgb,var(--navy) 70%,transparent)}
+  .kit-dl-main{flex:1 1 420px;min-width:0}
+  .kit-badge{display:inline-block;font-size:12px;font-weight:800;letter-spacing:.03em;
+    color:#fff;background:var(--navy);border-radius:999px;padding:5px 14px;margin-bottom:14px}
+  .kit-dl h3{font-size:21px;font-weight:850;color:var(--navy);line-height:1.35}
+  .kit-dl p{font-size:15px;color:var(--ink-soft);line-height:1.8;margin-top:11px;max-width:62ch}
+  .kit-dl-act{display:flex;flex-direction:column;align-items:flex-start;gap:12px;flex:0 0 auto}
+  .kit-dl-note{font-size:12.5px;color:var(--ink-faint);line-height:1.65}
+  .kit-steps{display:grid;grid-template-columns:repeat(3,1fr);gap:22px}
+  .kit-steps.two{grid-template-columns:1fr 1fr}
+  .kit-step{background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);
+    padding:26px 24px 24px;box-shadow:0 16px 38px -34px color-mix(in srgb,var(--navy) 80%,transparent)}
+  .kit-step h3{font-size:18px;font-weight:820;color:var(--navy);margin:14px 0 10px;line-height:1.4}
+  .kit-step p{font-size:15px;color:var(--ink-soft);line-height:1.78}
+  .kit-step p + p{margin-top:10px}
+  .kit-n{display:inline-grid;place-items:center;width:42px;height:42px;border-radius:13px;
+    background:linear-gradient(135deg,var(--brand),var(--brand-strong));color:#fff;
+    font-size:18px;font-weight:850;font-variant-numeric:tabular-nums}
+  .kit-tip{font-size:13.5px;color:var(--ink-faint);line-height:1.7;
+    border-left:3px solid var(--brand-tint-2);padding-left:12px;margin-top:16px}
+  .kit-note{max-width:900px;margin:34px auto 0;font-size:14.5px;color:var(--ink-soft);
+    line-height:1.85;text-align:center;background:var(--surface);
+    border:1px solid var(--line);border-radius:var(--r-md);padding:18px 22px}
+  .sec-alt .kit-note{background:var(--surface)}
+  .kit-ul{list-style:none;padding:0;margin:0}
+  .kit-ul li{position:relative;font-size:15px;color:var(--ink-soft);line-height:1.78;padding-left:18px}
+  .kit-ul li + li{margin-top:11px}
+  .kit-ul li::before{content:"";position:absolute;left:0;top:.72em;width:7px;height:7px;
+    border-radius:50%;background:var(--brand)}
+  .kit-ul li b{color:var(--navy)}
+  .kit-tpl-box{display:grid;grid-template-columns:1.05fr 1fr;gap:26px;align-items:center;
+    margin-top:22px;padding:24px 28px;border:1px dashed var(--line);border-radius:var(--r-md);background:var(--surface)}
+  .kit-tpl-box h4{font-size:16px;font-weight:820;color:var(--navy);margin-bottom:9px}
+  .kit-tpl-box p{font-size:14.5px;color:var(--ink-soft);line-height:1.8}
+  .kit-tpl{width:100%;border-collapse:collapse;font-size:13.5px}
+  .kit-tpl th,.kit-tpl td{border:1px solid var(--line);padding:9px 11px;text-align:left;line-height:1.5}
+  .kit-tpl th{background:var(--brand-tint);color:var(--navy);font-weight:820;white-space:nowrap}
+  .kit-tpl td{color:var(--ink-soft)}
+  .kit-auth{display:flex;flex-direction:column;gap:24px}
+  .kit-auth-step{display:grid;grid-template-columns:1fr 1.1fr;gap:32px;align-items:center;
+    background:var(--surface);border:1px solid var(--line);border-radius:var(--r-md);padding:26px 28px;
+    box-shadow:0 18px 44px -40px color-mix(in srgb,var(--navy) 85%,transparent)}
+  .kit-auth-txt h3{font-size:19px;font-weight:840;color:var(--navy);margin:13px 0 11px;line-height:1.45}
+  .kit-auth-txt p{font-size:15px;color:var(--ink-soft);line-height:1.8}
+  .kit-auth-txt p + p{margin-top:9px}
+  .kit-fig{display:block;border:1px solid var(--line);border-radius:13px;overflow:hidden;
+    background:var(--surface-2);transition:transform .2s ease,box-shadow .2s ease}
+  .kit-fig:hover{transform:translateY(-2px);
+    box-shadow:0 18px 38px -28px color-mix(in srgb,var(--navy) 85%,transparent)}
+  .kit-fig img{display:block;width:100%;height:auto}
+  .kit-fig-cap{display:block;font-size:12px;font-weight:700;color:var(--ink-faint);
+    padding:9px 13px;border-top:1px solid var(--line);background:var(--surface)}
+  @media (max-width:980px){
+    .kit-tpl-box,.kit-auth-step{grid-template-columns:1fr;gap:18px}
+  }
+  @media (max-width:980px){
+    .kit-steps,.kit-steps.two{grid-template-columns:1fr}
+    .kit-dl{padding:24px 22px}
+    .kit-dl-act{flex:1 1 100%}
+  }
+</style>
 <noscript><style>.reveal{opacity:1;transform:none}.page{display:block!important}.page-head{display:block!important}.nav-links{display:flex!important;position:static;flex-direction:row;box-shadow:none;border:0;padding:0;background:transparent}
 </style></noscript>
 </head>
@@ -1063,6 +1131,7 @@
       <a href="#/five" data-page="five">運營四大重點</a>
       <a href="#/exposure" data-page="exposure">曝光解決方案</a>
       <a href="#/publish" data-page="publish">發品與標題優化</a>
+      <a href="#/ext-install" data-page="ext-install">批量發品工具</a>
       <a href="#/click" data-page="click">點擊率解決方案</a>
       <a href="#/convert" data-page="convert">詢盤轉化訂單</a>
       <a href="#/star" data-page="star">星等級規則</a>
@@ -1641,7 +1710,7 @@
       <p class="srcnote">發品規範與後台路徑以商家後台當前版本為準。</p>
     </div>
   </section>
-  <div class="wrap"><div class="page-foot"><div class="pager"><div class="wrap-pad"><a href="#/exposure"><span><i>上一頁</i>‹ 曝光解決方案</span></a><a class="next" href="#/click"><span><i>下一頁</i>點擊率解決方案 ›</span></a></div></div></div></div>
+  <div class="wrap"><div class="page-foot"><div class="pager"><div class="wrap-pad"><a href="#/exposure"><span><i>上一頁</i>‹ 曝光解決方案</span></a><a class="next" href="#/ext-install"><span><i>下一頁</i>批量發品工具 ›</span></a></div></div></div></div>
 </section>
 
 <section class="page" id="page-click">
@@ -1719,7 +1788,7 @@
     </div>
       </div>
     </section>
-  <div class="wrap"><div class="page-foot"><div class="pager"><div class="wrap-pad"><a href="#/publish"><span><i>上一頁</i>‹ 發品與標題優化</span></a><a class="next" href="#/convert"><span><i>下一頁</i>詢盤轉化訂單解決方案 ›</span></a></div></div></div></div>
+  <div class="wrap"><div class="page-foot"><div class="pager"><div class="wrap-pad"><a href="#/ext-install"><span><i>上一頁</i>‹ 批量發品工具</span></a><a class="next" href="#/convert"><span><i>下一頁</i>詢盤轉化訂單解決方案 ›</span></a></div></div></div></div>
 </section>
 <section class="page" id="page-convert">
   <header class="page-head">
@@ -1866,6 +1935,196 @@
       </div>
     </section>
   <div class="wrap"><div class="page-foot"><div class="pager"><div class="wrap-pad"><a href="#/star"><span><i>上一頁</i>‹ 星等級規則</span></a><a class="next" href="#/saa"><span><i>下一頁</i>SAA 專區 ›</span></a></div></div></div></div>
+</section>
+
+<section class="page" id="page-ext-install">
+  <header class="page-head">
+  <canvas class="hero-wavy" aria-hidden="true"></canvas>
+  <div class="wrap">
+ <header class="sec-head reveal">
+      <span class="eyebrow"><span class="dot"></span>工具 / 批量發品</span>
+      <h2>批量發品工具：安裝到 Chrome</h2>
+      <p>下載壓縮檔 → 解壓縮 → 到 <code>chrome://extensions</code> 把資料夾拖進去，三步就裝好，約 3 分鐘。裝完貼上授權碼即可開始發品。</p>
+    </header>
+  </div></header>
+
+  <section class="sec">
+    <div class="wrap">
+
+      <div class="kit-dl reveal">
+        <div class="kit-dl-main">
+          <span class="kit-badge">v0.8.3 ｜ Chrome 114+</span>
+          <h3>批量發品工作台</h3>
+          <p>由阿里客戶經理 Sam 製作的 Chrome 擴充：Excel／CSV 驅動，讀表 → 自動開複製商品頁 → 依序填標題、商品關鍵詞、6 張主圖 → 自動提交發布或存草稿。全程在你自己的 Chrome 分頁裡完成，資料不經過別人的伺服器。</p>
+        </div>
+        <div class="kit-dl-act">
+          <a class="btn btn-primary" href="ext/ali-sam_v0.8.3.zip" download="ali-sam_v0.8.3.zip">下載安裝檔（.zip）</a>
+          <a class="btn btn-ghost" href="ext/ali-sam-example-table.xlsx" download="發品範例表格.xlsx">下載 Excel 範本</a>
+          <span class="kit-dl-note">安裝檔 464 KB，解壓後是一個 publisher-kit 資料夾<br>Excel 範本 10 KB，三欄位，填好直接上傳到工具</span>
+        </div>
+      </div>
+
+      <div class="kit-tpl-box reveal">
+        <div>
+          <h4>Excel 範本只有三欄</h4>
+          <p>下載後把第二列「填寫提示」刪掉，換成你的商品資料即可；<b>產品編號要跟素材資料夾名稱一致</b>，工具才對得上圖片。存成 .xlsx 或 .csv 都能上傳。</p>
+        </div>
+        <table class="kit-tpl">
+          <thead><tr><th>產品編號</th><th>商品名稱</th><th>商品關鍵詞</th></tr></thead>
+          <tbody>
+            <tr><td>（跟資料夾名稱需要一樣）</td><td>產品標題</td><td>產品的關鍵字</td></tr>
+            <tr><td>KCP-001</td><td>你的商品標題</td><td>你的關鍵詞</td></tr>
+          </tbody>
+        </table>
+      </div>
+
+      <header class="sec-head reveal" style="margin-top:64px">
+        <span class="eyebrow"><span class="dot"></span>三步安裝</span>
+        <h2>下載、開擴充頁、拖進去</h2>
+        <p>整個過程不需要工程背景，也不需要註冊任何帳號。</p>
+      </header>
+
+      <div class="kit-steps">
+        <div class="kit-step reveal">
+          <span class="kit-n">1</span>
+          <h3>下載並解壓縮</h3>
+          <p>點上面的「下載壓縮檔」，在<code>下載</code>資料夾找到 <code>ali-sam_v0.8.3.zip</code>，雙擊解壓。</p>
+          <p>macOS 解出來就是 <code>publisher-kit</code> 資料夾；Windows 如果外面還包著一層，往裡點到<b>看得到 manifest.json</b> 的那一層。</p>
+          <p class="kit-tip">解壓後請把資料夾放到固定位置（例如「文件」）。Chrome 是直接讀這個資料夾，刪掉或搬走，工具就失效。</p>
+        </div>
+        <div class="kit-step reveal">
+          <span class="kit-n">2</span>
+          <h3>打開擴充功能管理頁</h3>
+          <p>在 Chrome 網址列輸入 <code>chrome://extensions</code> 後按 Enter。</p>
+          <p>頁面右上角把<b>開發人員模式</b>打開（開關變成藍色）。沒開這個開關，就看不到「載入未封裝項目」。</p>
+          <p class="kit-tip">這是 Chrome 對「非商店來源」擴充的標準流程，任何自製或企業內部工具都一樣。</p>
+        </div>
+        <div class="kit-step reveal">
+          <span class="kit-n">3</span>
+          <h3>把資料夾拖進去</h3>
+          <p>直接把整個 <code>publisher-kit</code> 資料夾拖到這個頁面中央，出現「放開即可安裝」就放手。</p>
+          <p>清單出現「批量發品工作台」、工具列右上角多一個圖示，就裝好了。</p>
+          <p class="kit-tip">拖不動的話改用按鈕：左上「載入未封裝項目」→ 選 <code>publisher-kit</code> 資料夾 → 開啟，效果完全相同。</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="sec sec-alt">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <span class="eyebrow"><span class="dot"></span>第一次開啟</span>
+        <h2>啟用授權，工具才會亮</h2>
+        <p>工具是授權版，一機一碼。第一次使用花一分鐘做完這四步，之後不用再輸入。</p>
+      </header>
+
+      <div class="kit-auth">
+        <div class="kit-auth-step reveal">
+          <div class="kit-auth-txt">
+            <span class="kit-n">1</span>
+            <h3>點右上角的「授權管理」</h3>
+            <p>安裝完成後點工具列的擴充圖示，會打開工作台首頁。首頁<b>右上角那顆橘色「授權管理」</b>按鈕，就是啟用的入口，點下去進入授權啟用中心。</p>
+            <p class="kit-tip">首頁上方那條紅字「尚未啟用授權」是在提醒你還沒啟用，不是安裝出錯。</p>
+          </div>
+          <a class="kit-fig" href="ext/img/step1-auth.jpg" target="_blank" rel="noopener">
+            <img src="ext/img/step1-auth.jpg" alt="工作台首頁右上角的授權管理按鈕" loading="lazy">
+            <span class="kit-fig-cap">工作台首頁 → 右上角「授權管理」（點圖放大）</span>
+          </a>
+        </div>
+
+        <div class="kit-auth-step reveal">
+          <div class="kit-auth-txt">
+            <span class="kit-n">2</span>
+            <h3>填國際站網址，按複製，傳給 Sam</h3>
+            <p>在「當前店鋪主頁鏈接」欄位填入你的國際站店鋪網址（像 <code>https://你的帳號.en.alibaba.com/</code>），再按<b>「一鍵複製完整授權信息，發給發碼方」</b>。</p>
+            <p>把複製到的內容（本機機器碼＋店鋪鏈接）貼進訊息傳給 Sam，就會拿到一組授權碼。</p>
+            <p class="kit-tip">機器碼是這台電腦的識別碼，重開機、換螢幕都不影響；重裝擴充或換 Chrome 設定檔才會變。</p>
+          </div>
+          <a class="kit-fig" href="ext/img/step2-copy.jpg" target="_blank" rel="noopener">
+            <img src="ext/img/step2-copy.jpg" alt="填入店鋪網址後按一鍵複製" loading="lazy">
+            <span class="kit-fig-cap">填入店鋪網址 → 按「一鍵複製完整授權信息」（點圖放大）</span>
+          </a>
+        </div>
+
+        <div class="kit-auth-step reveal">
+          <div class="kit-auth-txt">
+            <span class="kit-n">3</span>
+            <h3>貼上授權碼，按啟用</h3>
+            <p>把 Sam 給的授權碼（<code>PK1.</code> 開頭的一長串）整段貼進「第二步」的欄位，按<b>「確認啟用並點亮工具」</b>。</p>
+            <p>啟用成功後，拉到頁面最下方點<b>「開工作台首頁」</b>，工具就點亮了，可以開始配置與發品。</p>
+          </div>
+          <a class="kit-fig" href="ext/img/step3-activate.jpg" target="_blank" rel="noopener">
+            <img src="ext/img/step3-activate.jpg" alt="貼上授權碼後按確認啟用" loading="lazy">
+            <span class="kit-fig-cap">貼授權碼 → 「確認啟用並點亮工具」→ 最下方「開工作台首頁」（點圖放大）</span>
+          </a>
+        </div>
+      </div>
+
+      <p class="kit-note reveal">一機一碼：授權碼綁定這台電腦與這間店鋪，不可轉讓或公開分享。到期或換電腦後，把新的機器碼傳給 Sam 重新簽發一張貼上即可。驗證全程在你自己的電腦本機完成，不連任何伺服器。</p>
+    </div>
+  </section>
+
+  <section class="sec">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <span class="eyebrow"><span class="dot"></span>裝好之後</span>
+        <h2>第一次別急著整批跑</h2>
+        <p>先跑一條，確認欄位都認得、主圖都對得上，再放大到整批，可以省掉大量重工。</p>
+      </header>
+
+      <div class="grid2 reveal">
+        <div class="card">
+          <h4>先做這三件事</h4>
+          <ul class="kit-ul">
+            <li><b>參考商品 ID</b>：填一個你要複製框架的既有商品（只複製框架，不會帶走它的標題與關鍵詞）。</li>
+            <li><b>上傳 Excel／CSV</b>：直接用上面的範本，三欄是「產品編號、商品名稱、商品關鍵詞」，欄位順序不拘。</li>
+            <li><b>素材根目錄</b>：選放圖片的資料夾；子資料夾名稱等於編號時，會自動對應到該商品。</li>
+          </ul>
+        </div>
+        <div class="card">
+          <h4>再跑一條驗證</h4>
+          <ul class="kit-ul">
+            <li>配置頁按「下一步：預檢並執行」，先檢查參考商品 ID、欄位識別與每行主圖數。</li>
+            <li>把「本次發布數量」設成 <b>1</b>，先發布一條並到後台確認結果。</li>
+            <li>確認沒問題後再改回 0（全部），並把每條間隔設 8 秒以上，降低後台風控風險。</li>
+          </ul>
+        </div>
+      </div>
+
+      <p class="kit-note reveal">執行期間請保持發品頁的標籤頁開著。Chrome 上方出現黃色「正在調試此瀏覽器」是工具使用除錯權限的正常提示，不要按取消或關閉，否則當次操作會中斷。</p>
+
+      <div class="reveal" style="text-align:center;margin-top:34px">
+        <a class="btn btn-ghost" href="#/publish">看發品與標題優化的做法 &rsaquo;</a>
+      </div>
+    </div>
+  </section>
+
+  <section class="sec sec-alt">
+    <div class="wrap">
+      <header class="sec-head reveal">
+        <span class="eyebrow"><span class="dot"></span>常見問題</span>
+        <h2>裝不起來的時候看這裡</h2>
+      </header>
+
+      <div class="tablewrap reveal">
+        <table class="paths">
+          <thead><tr><th>遇到的狀況</th><th>原因</th><th>怎麼解</th></tr></thead>
+          <tbody>
+            <tr><td>拖進去後顯示「資訊清單檔案遺失」或 <i>Manifest file is missing</i></td><td>拖錯層級：拖到外層資料夾，或只拖了裡面的檔案</td><td>往裡點到<b>看得到 manifest.json</b> 的那一層資料夾，再拖一次</td></tr>
+            <tr><td>頁面頂端出現黃色「正在調試此瀏覽器」</td><td>工具用除錯權限模擬真人點擊，屬正常提示</td><td>執行期間不要按「取消」或關掉；跑完再把工具關閉即可</td></tr>
+            <tr><td>擴充功能頁找不到工具，或圖示是灰色的</td><td>開發人員模式沒開，或資料夾被移動／刪除</td><td>重新開啟開發人員模式；或用「載入未封裝項目」重新選一次資料夾</td></tr>
+            <tr><td>打開工作台被擋在授權頁</td><td>這台電腦還沒啟用授權碼</td><td>把本機機器碼傳給發碼方，拿到授權碼後貼上啟用</td></tr>
+            <tr><td>換電腦或重裝 Chrome 後說授權失效</td><td>機器碼跟著電腦與 Chrome 設定檔改變</td><td>把新的機器碼傳給發碼方，重新簽發一張</td></tr>
+            <tr><td>載入時直接報錯、載不進去</td><td>Chrome 版本過舊（工具需要 114 以上）</td><td>更新 Chrome 後重新載入</td></tr>
+            <tr><td>想換成新版本</td><td>移除後重裝，可能導致機器碼改變</td><td>用新檔覆蓋原本的 <code>publisher-kit</code> 資料夾，回擴充功能頁按「重新載入」</td></tr>
+          </tbody>
+        </table>
+      </div>
+    </div>
+  </section>
+
+  <div class="wrap"><div class="page-foot"><div class="pager"><div class="wrap-pad"><a href="#/publish"><span><i>上一頁</i>‹ 發品與標題優化</span></a><a class="next" href="#/click"><span><i>下一頁</i>點擊率解決方案 ›</span></a></div></div></div></div>
 </section>
 
 <section class="page aw" id="page-accio">
@@ -2336,6 +2595,7 @@
           <a href="#/five" data-page="five">運營四大重點</a>
           <a href="#/exposure" data-page="exposure">三套解決方案</a>
           <a href="#/publish" data-page="publish">發品與標題優化</a>
+          <a href="#/ext-install" data-page="ext-install">批量發品工具</a>
           <a href="#/star" data-page="star">星等級規則</a>
           <a href="#/paths" data-page="paths">路徑速查</a>
           <a href="#/saa" data-saa="1">SAA 專區</a>
@@ -2899,8 +3159,9 @@ const PATHS = [
 
 /* ---------------- hash router ---------------- */
 (function(){
-  var ROUTES=['home','mindmap','five','exposure','publish','click','convert','star','paths','saa','saa-commands','saa-flows','saa-vs','accio','accio-lib'];
+  var ROUTES=['home','mindmap','five','exposure','publish','ext-install','click','convert','star','paths','saa','saa-commands','saa-flows','saa-vs','accio','accio-lib'];
   var TITLES={home:'',mindmap:'營運心智圖',five:'運營四大重點',exposure:'曝光解決方案',publish:'發品與標題優化',
+    'ext-install':'批量發品工具',
     click:'點擊率解決方案',convert:'詢盤轉化訂單解決方案',star:'星等級規則',paths:'路徑速查',
     saa:'SAA 專區',
     'saa-commands':'SAA 指令地圖',
